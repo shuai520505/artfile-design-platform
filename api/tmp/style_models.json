@@ -1,0 +1,85 @@
+[
+  {
+    "id": "0beb978c-9de9-4799-a7b0-3118ed9b8a5f",
+    "designerId": "1dd1da72-fcf3-45b1-8015-4074341d0340",
+    "name": "111",
+    "description": "111",
+    "styleTags": [
+      "11111"
+    ],
+    "trainingImages": [
+      "/uploads/å±å¹æªå¾_2025-10-14_212145_1765094035523.png",
+      "/uploads/å±å¹æªå¾_2025-10-14_212523_1765094035775.png",
+      "/uploads/å±å¹æªå¾_2025-10-14_212851_1765094037960.png",
+      "/uploads/å±å¹æªå¾_2025-10-14_213127_1765094038234.png",
+      "/uploads/å±å¹æªå¾_2025-10-14_213248_1765094040375.png",
+      "/uploads/å±å¹æªå¾_2025-10-14_213446_1765094040678.png",
+      "/uploads/å±å¹æªå¾_2025-10-14_213831_1765094042786.png",
+      "/uploads/å±å¹æªå¾_2025-10-14_221050_1765094043113.png",
+      "/uploads/å±å¹æªå¾_2025-10-14_221218_1765094045201.png",
+      "/uploads/å±å¹æªå¾_2025-10-14_222046_1765094045530.png"
+    ],
+    "modelType": "stable_diffusion",
+    "status": "ready",
+    "accuracy": 0.85,
+    "usageCount": 12,
+    "rating": 0.88,
+    "isPublic": true,
+    "createdAt": "2025-12-07T07:54:07.621Z",
+    "updatedAt": "2025-12-16T12:56:34.581Z"
+  },
+  {
+    "id": "5bb2c373-6c2f-4ac6-b20c-a3d74610a347",
+    "designerId": "1dd1da72-fcf3-45b1-8015-4074341d0340",
+    "name": "111",
+    "description": "1111",
+    "styleTags": [
+      "11111"
+    ],
+    "trainingImages": [
+      "/uploads/å±å¹æªå¾_2025-10-14_212145_1765094012223.png",
+      "/uploads/å±å¹æªå¾_2025-10-14_212523_1765094012456.png",
+      "/uploads/å±å¹æªå¾_2025-10-14_212851_1765094014684.png",
+      "/uploads/å±å¹æªå¾_2025-10-14_213127_1765094014888.png",
+      "/uploads/å±å¹æªå¾_2025-10-14_213248_1765094017115.png",
+      "/uploads/å±å¹æªå¾_2025-10-14_213446_1765094017304.png",
+      "/uploads/å±å¹æªå¾_2025-10-14_213831_1765094019504.png",
+      "/uploads/å±å¹æªå¾_2025-10-14_221050_1765094019721.png",
+      "/uploads/å±å¹æªå¾_2025-10-14_221218_1765094021941.png",
+      "/uploads/å±å¹æªå¾_2025-10-14_222046_1765094022163.png"
+    ],
+    "modelType": "stable_diffusion",
+    "status": "ready",
+    "accuracy": 0.92,
+    "usageCount": 0,
+    "rating": 0,
+    "isPublic": true,
+    "createdAt": "2025-12-07T07:53:44.398Z",
+    "updatedAt": "2025-12-07T07:53:49.409Z"
+  },
+  {
+    "id": "365039a8-69e4-4960-a193-5ae6bb0209c3",
+    "designerId": "3bd1e81c-66cb-4f2d-ada2-38c0631b201e",
+    "name": "测试模型2",
+    "description": "说明",
+    "styleTags": [
+      "二次元",
+      "国风"
+    ],
+    "trainingImages": [
+      "/uploads/a.jpg",
+      "/uploads/b.jpg",
+      "/uploads/c.jpg",
+      "/uploads/d.jpg",
+      "/uploads/e.jpg"
+    ],
+    "modelType": "stable_diffusion",
+    "status": "ready",
+    "accuracy": 0.76,
+    "usageCount": 120,
+    "rating": 0.86,
+    "isPublic": true,
+    "createdAt": "2025-12-07T07:36:29.812Z",
+    "updatedAt": "2025-12-16T15:43:35.292Z"
+  }
+]
