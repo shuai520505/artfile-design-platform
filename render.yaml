@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: jumeng-api
+    env: node
+    rootDirectory: jumeng-platform/api
+    buildCommand: npm install && npm run build
+    startCommand: node dist/index.js
+    autoDeploy: true
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_REFRESH_SECRET
+        generateValue: true
+      - key: CORS_ORIGIN
+        value: https://jumeng-platform-ab93u6lwb-wudangs-projects-c40dd114.vercel.app
+
