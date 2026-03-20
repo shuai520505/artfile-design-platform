@@ -10,10 +10,11 @@ services:
     envVars:
       - key: NODE_ENV
         value: production
+      - key: DATABASE_URL
+        value: "" # 填写 Railway DATABASE_URL
       - key: JWT_SECRET
         generateValue: true
       - key: JWT_REFRESH_SECRET
         generateValue: true
       - key: CORS_ORIGIN
-        value: https://jumeng-platform-ab93u6lwb-wudangs-projects-c40dd114.vercel.app
-
+        value: "" # 填写 Vercel 域名

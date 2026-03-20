@@ -38,7 +38,7 @@ function Navbar() {
       <div className="navbar-inner">
         <Link to="/" className="navbar-brand">
           <div className="brand-icon">🎨</div>
-          <span className="brand-text">绘梦文渊</span>
+           <span className="brand-text">画档Artfile</span>
         </Link>
 
         {/* 桌面导航 */}
@@ -117,10 +117,10 @@ function Footer() {
       <div className="footer-content">
         <div className="footer-brand">
           <span className="brand-icon">🎨</span>
-          <span>绘梦文渊</span>
+          <span>画档Artfile</span>
         </div>
         <p className="footer-tagline">让创作更简单 · 约稿 · 共创 · 展示</p>
-        <p className="footer-copy">© 2024 绘梦文渊 · 提供约稿与共创服务</p>
+         <p className="footer-copy">© 2024 画档Artfile · 提供约稿与共创服务</p>
       </div>
     </footer>
   );

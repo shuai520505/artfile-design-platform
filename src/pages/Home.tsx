@@ -64,7 +64,7 @@ export default function Home() {
       <section className="hero">
         <h1 className="hero-title">
           让创作更简单
-          <span className="gradient-text">绘梦文渊 C2C美工共创平台</span>
+          <span className="gradient-text">画档Artfile C2C设计交易平台</span>
         </h1>
         <p className="hero-subtitle">
           AI辅助创作 · 风格模型训练 · 设计师约稿 · 共创展示平台

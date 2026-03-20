@@ -38,7 +38,7 @@ router.post('/image', authenticateToken, upload.single('file'), asyncHandler(asy
 
   try {
     const image = await Jimp.read(filePath);
-    const watermarkText = '绘梦文渊 PREVIEW';
+    const watermarkText = '画档Artfile PREVIEW';
     const font = await Jimp.loadFont(Jimp.FONT_SANS_16_WHITE);
 
     image.opacity(0.96);

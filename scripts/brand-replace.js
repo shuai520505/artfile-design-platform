@@ -6,8 +6,10 @@ const ignoreDirs = new Set(['node_modules', 'dist', '.git', '.vscode', '.idea', 
 const exts = new Set(['.ts', '.tsx', '.js', '.jsx', '.html', '.css']);
 
 const mappings = [
-  { from: /\bJUMENG PREVIEW\b/g, to: '绘梦文渊 PREVIEW' },
-  { from: /\bJUMENG\b/g, to: '绘梦文渊' },
+  { from: /\bJUMENG PREVIEW\b/g, to: '画档Artfile PREVIEW' },
+  { from: /\bJUMENG\b/g, to: '画档Artfile' },
+  { from: /\b绘梦文渊\b/g, to: '画档Artfile' },
+  { from: /\b绘梦文渊 PREVIEW\b/g, to: '画档Artfile PREVIEW' },
 ];
 
 function shouldProcess(file) {

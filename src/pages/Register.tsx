@@ -90,7 +90,7 @@ export default function Register() {
       <div className="card auth-card animate-fade-in">
         <div style={{ textAlign: 'center', marginBottom: '32px' }}>
           <div style={{ fontSize: '48px', marginBottom: '16px' }}>🎨</div>
-          <h1 className="auth-title">加入绘梦文渊</h1>
+           <h1 className="auth-title">加入画档Artfile</h1>
           <p className="auth-subtitle">创建账号，开启你的创作之旅</p>
         </div>
 

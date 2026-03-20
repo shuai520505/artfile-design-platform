@@ -106,7 +106,7 @@ app.get('/api/auth/profile', async (req, res) => {
 
 // 路由：通知
 app.get('/api/notifications', (req, res) => {
-  res.json({ success: true, message: '欢迎使用绘梦文渊！开始你的创作之旅吧。' });
+  res.json({ success: true, message: '欢迎使用画档Artfile！开始你的创作之旅吧。' });
 });
 
 // 路由：创建约稿
@@ -167,7 +167,7 @@ app.get('/api/artworks', (req, res) => {
 });
 
 app.listen(PORT, () => {
-  console.log(`\n🎨 Mock API 服务器已启动`);
+  console.log(`\n🎨 画档Artfile Mock API 服务器已启动`);
   console.log(`📡 地址: http://localhost:${PORT}`);
   console.log(`\n测试账号: test@example.com / 123456`);
   console.log(`\n按 Ctrl+C 停止服务器\n`);

@@ -86,7 +86,7 @@ export default function Login() {
         <div style={{ textAlign: 'center', marginBottom: 32 }}>
           <div style={{ fontSize: 48, marginBottom: 16 }}>🎨</div>
           <h1 className="auth-title">欢迎回来</h1>
-          <p className="auth-subtitle">登录绘梦文渊，继续你的创作之旅</p>
+           <p className="auth-subtitle">登录画档Artfile，继续你的创作之旅</p>
         </div>
 
         {/* Message */}

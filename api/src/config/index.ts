@@ -40,7 +40,7 @@ export const config = {
 
   // Platform Settings
   platform: {
-    name: process.env.PLATFORM_NAME || '绘梦文渊',
+    name: process.env.PLATFORM_NAME || '画档Artfile',
     commissionRate: parseFloat(process.env.PLATFORM_COMMISSION_RATE || '0.10'),
     maxRevisions: parseInt(process.env.MAX_REVISIONS_DEFAULT || '2'),
     orderAutoCancelHours: parseInt(process.env.ORDER_AUTO_CANCEL_HOURS || '24'),

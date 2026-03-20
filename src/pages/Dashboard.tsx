@@ -114,7 +114,7 @@ export default function Dashboard() {
     <div className="dashboard container">
       <div className="hero">
         <h2>我的工作台</h2>
-        <p className="muted">{profile ? `欢迎，${profile.username}` : '欢迎使用绘梦文渊'}</p>
+        <p className="muted">{profile ? `欢迎，${profile.username}` : '欢迎使用画档Artfile'}</p>
         <div className="credit-balance" style={{ marginTop: 12, fontSize: 18, fontWeight: 600 }}>
           当前积分：{credits} （{credits / 100}元）
         </div>
@@ -159,7 +159,7 @@ export default function Dashboard() {
 
         <section className="card">
           <div className="section-title">进度水印预览</div>
-          <p className="subtitle">上传图片，生成带 “绘梦文渊 PREVIEW” 的水印预览</p>
+           <p className="subtitle">上传图片，生成带 “画档Artfile PREVIEW” 的水印预览</p>
           <input className="input" type="file" accept="image/*" onChange={(e) => {
             const f = e.target.files?.[0];
             if (f) uploadImage(f);

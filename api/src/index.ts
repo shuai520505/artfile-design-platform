@@ -78,7 +78,7 @@ app.use(morgan('combined'));
 app.get('/health', (req, res) => {
   res.json({
     success: true,
-    message: '绘梦文渊API服务运行正常',
+    message: '画档Artfile API服务运行正常',
     timestamp: new Date().toISOString(),
     uptime: process.uptime(),
     environment: config.nodeEnv,
@@ -89,7 +89,7 @@ app.get('/health', (req, res) => {
 app.get('/api/docs', (req, res) => {
   res.json({
     success: true,
-    message: '绘梦文渊API文档',
+    message: '画档Artfile API文档',
     version: '1.0.0',
     endpoints: {
       auth: '/api/auth',
@@ -209,7 +209,7 @@ process.on('SIGINT', () => {
 });
 
 app.listen(PORT, () => {
-  console.log(`🚀 绘梦文渊API服务器启动成功！`);
+  console.log(`🚀 画档Artfile API服务器启动成功！`);
   console.log(`📡 运行在端口: ${PORT}`);
   console.log(`🌍 环境: ${config.nodeEnv}`);
   console.log(`🔗 健康检查: http://localhost:${PORT}/health`);

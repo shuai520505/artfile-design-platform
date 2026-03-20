@@ -25,3 +25,9 @@ dist-ssr
 
 .vercel
 .env*.local
+.env
+api/.env
+api/tmp/
+api/tsconfig.tsbuildinfo
+nul
+api/nul

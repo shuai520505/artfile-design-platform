@@ -1,0 +1,32 @@
+services:
+  - type: web
+    name: jumeng-api
+    env: node
+    rootDirectory: jumeng-platform/api
+    buildCommand: npm install && npm run build
+    startCommand: node dist/index.js
+    autoDeploy: true
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "3001"
+      - key: DATABASE_URL
+        value: ""  # 填入 Supabase 连接字符串 或 Railway PostgreSQL DATABASE_URL
+      - key: SUPABASE_URL
+        value: ""  # 填入 Supabase Project URL (如 https://xyz.supabase.co)
+      - key: SUPABASE_ANON_KEY
+        value: ""  # 填入 Supabase anon public key
+      - key: SUPABASE_SERVICE_KEY
+        value: ""  # 填入 Supabase service_role key
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_REFRESH_SECRET
+        generateValue: true
+      - key: CORS_ORIGIN
+        value: ""  # 填入 Vercel 前端域名 (如 https://your-app.vercel.app)
+      - key: JWT_EXPIRES_IN
+        value: "7d"
+      - key: JWT_REFRESH_EXPIRES_IN
+        value: "30d"
